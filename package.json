@@ -1,0 +1,14 @@
+{
+  "name": "grabdocs-jest-tests",
+  "version": "1.0.0",
+  "description": "Jest + Playwright end-to-end tests for GrabDocs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "playwright": "^1.48.0",
+    "dotenv": "^16.4.0"
+  }
+}
